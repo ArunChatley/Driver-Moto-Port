@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DriverMotoPort</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="title_activity_maps">Map</string>
+
+    <string name="nameerror">Enter a valid name</string>
+    <string name="unique_id_error">Enter a valid Unique Id</string>
+    <string name="emailerror">Enter a valid email</string>
+    <string name="mobileerror">Enter a valid mobile</string>
+</resources>

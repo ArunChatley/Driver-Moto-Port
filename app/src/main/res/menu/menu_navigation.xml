@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/homeicon"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_History"
+        android:icon="@drawable/historyicon"
+        android:title="Ride History" />
+    <item
+        android:id="@+id/nav_Notifications"
+        android:icon="@drawable/notificationicon"
+        android:title="Notifications" />
+
+    <!--<item-->
+        <!--android:id="@+id/nav_setting"-->
+        <!--android:icon="@drawable/settingicon"-->
+        <!--android:title="Settings" />-->
+    <item
+        android:id="@+id/nav_Help"
+        android:icon="@drawable/helpicon"
+        android:title="Help" />
+    <item
+        android:id="@+id/nav_Logout"
+        android:icon="@drawable/logouticon"
+        android:title="Logout" />
+</menu>
